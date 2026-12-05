@@ -38,5 +38,6 @@ Resurrected Remix 17.0 (Android 17, built on LineageOS 24).
 | Device | Codename | Maintainer |
 |---|---|---|
 | Motorola G82 5G | `rhodep` | [Akky](https://github.com/Akkyhere) |
+| Motorola Edge+ (2023) / Edge 40 Pro | `rtwo` | [SyRkLeS](https://github.com/Syrkles217) |
 
 Downloads: [resurrectedremix.com](https://resurrectedremix.com/#devices)
