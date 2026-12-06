@@ -11,6 +11,7 @@ Resurrected Remix 17.0 (Android 17, built on LineageOS 24).
 | OnePlus 15 | `infiniti` | [OscarM1019](https://github.com/osm1019) |
 | OnePlus 13R | `giulia` | [franlop77](https://github.com/chuspita) |
 | OnePlus Ace 5 | `giuliac` | [franlop77](https://github.com/chuspita) |
+| OnePlus Nord 5 | `lexus` | [stahed](https://github.com/sm6150-dreams) |
 
 ## Xiaomi
 
@@ -26,6 +27,7 @@ Resurrected Remix 17.0 (Android 17, built on LineageOS 24).
 | Device | Codename | Maintainer |
 |---|---|---|
 | Pixel 9a | `tegu` | [OscarM1019](https://github.com/osm1019) |
+| Pixel 9 Pro XL | `komodo` | [OscarM1019](https://github.com/osm1019) |
 
 ## Nothing
 
