@@ -21,6 +21,7 @@ Resurrected Remix 17.0 (Android 17, built on LineageOS 24).
 | Redmi Note 10 Pro | `sweet` | [stahed](https://github.com/sm6150-dreams) |
 | POCO F7 | `onyx` | [jonhlcsgm](https://github.com/jonhlcsgm) |
 | POCO F5 | `marble` | [Ashwani](https://github.com/beingashwani) |
+| Redmi K20 Pro / Mi 9T Pro | `raphael` | [Bulla](https://github.com/bulla0x) |
 
 ## Google
 
