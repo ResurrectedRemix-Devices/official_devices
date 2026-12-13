@@ -29,6 +29,10 @@ Resurrected Remix 17.0 (Android 17, built on LineageOS 24).
 |---|---|---|
 | Pixel 9a | `tegu` | [OscarM1019](https://github.com/osm1019) |
 | Pixel 9 Pro XL | `komodo` | [OscarM1019](https://github.com/osm1019) |
+| Pixel 10 | `frankel` | [EliteDarkKaiser](https://github.com/austineyoung2000) |
+| Pixel 10 Pro | `blazer` | [EliteDarkKaiser](https://github.com/austineyoung2000) |
+| Pixel 10 Pro XL | `mustang` | [EliteDarkKaiser](https://github.com/austineyoung2000) |
+| Pixel 10 Pro Fold | `rango` | [EliteDarkKaiser](https://github.com/austineyoung2000) |
 
 ## Nothing
 
