@@ -22,6 +22,7 @@ Resurrected Remix 17.0 (Android 17, built on LineageOS 24).
 | POCO F7 | `onyx` | [jonhlcsgm](https://github.com/jonhlcsgm) |
 | POCO F5 | `marble` | [Ashwani](https://github.com/beingashwani) |
 | Redmi K20 Pro / Mi 9T Pro | `raphael` | [Bulla](https://github.com/bulla0x) |
+| Redmi Note 9S / 9 Pro / 9 Pro Max / POCO M2 Pro | `miatoll` | [Saamitk](https://github.com/Saamitk) |
 
 ## Google
 
