@@ -12,6 +12,7 @@ Resurrected Remix 17.0 (Android 17, built on LineageOS 24).
 | OnePlus 13R | `giulia` | [franlop77](https://github.com/chuspita) |
 | OnePlus Ace 5 | `giuliac` | [franlop77](https://github.com/chuspita) |
 | OnePlus Nord 5 | `lexus` | [stahed](https://github.com/sm6150-dreams) |
+| OnePlus 12 | `waffle` | [MeanJean](https://github.com/jeanrivera) |
 
 ## Xiaomi
 
