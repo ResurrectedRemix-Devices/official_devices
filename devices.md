@@ -34,6 +34,10 @@ Resurrected Remix 17.0 (Android 17, built on LineageOS 24).
 | Pixel 7 | `panther` | [Duhjoker](https://github.com/Biohazardousrom) |
 | Pixel 7 Pro | `cheetah` | [Duhjoker](https://github.com/Biohazardousrom) |
 | Pixel 7a | `lynx` | [Duhjoker](https://github.com/Biohazardousrom) |
+| Pixel 8 | `shiba` | [Jrcable2](https://github.com/Jrcable1) |
+| Pixel 8 Pro | `husky` | [Jrcable2](https://github.com/Jrcable1) |
+| Pixel 8a | `akita` | [Jrcable2](https://github.com/Jrcable1) |
+| Pixel Tablet | `tangorpro` | [Jrcable2](https://github.com/Jrcable1) |
 
 ## Nothing
 
