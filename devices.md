@@ -42,6 +42,7 @@ Resurrected Remix 17.0 (Android 17, built on LineageOS 24).
 | Redmi Note 10 Pro | `sweet` | [stahed](https://github.com/sm6150-dreams) |
 | Redmi Note 9S / 9 Pro / 9 Pro Max / POCO M2 Pro | `miatoll` | [Saamitk](https://github.com/Saamitk) |
 | Redmi K20 Pro / Mi 9T Pro | `raphael` | [Bulla](https://github.com/bulla0x) |
+| Redmi Note 5 Pro | `whyred` | [Arijit78](https://github.com/Arijit78) |
 
 ## Motorola
 
